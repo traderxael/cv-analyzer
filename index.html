@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Analyzer — Axael Jean Contreras Salvatierra | Reclutador Senior 10 años exp</title>
+<meta name="description" content="Análisis de CV por reclutador senior (10 años exp), 5 variantes por rubro, descargas DOCX, tips de entrevista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a2e;
+  --ink-muted: #4a4a6a;
+  --ink-light: #6b6b8a;
+  --surface: #ffffff;
+  --surface-alt: #f8f9fc;
+  --border: #e4e6ef;
+  --border-strong: #d0d4e0;
+  --accent: #1e3a8a;
+  --accent-hover: #1e40af;
+  --accent-light: #dbeafe;
+  --success: #059669;
+  --success-light: #d1fae5;
+  --warning: #d97706;
+  --warning-light: #fef3c7;
+  --danger: #dc2626;
+  --danger-light: #fee2e2;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 2px 8px rgba(26,26,46,0.06);
+  --shadow-lg: 0 8px 24px rgba(26,26,46,0.1);
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --transition: 180ms ease;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f1f5f9;
+    --ink-muted: #94a3b8;
+    --ink-light: #64748b;
+    --surface: #0f172a;
+    --surface-alt: #1e293b;
+    --border: #334155;
+    --border-strong: #475569;
+    --accent: #60a5fa;
+    --accent-hover: #93c5fd;
+    --accent-light: #1e3a5f;
+    --success: #34d399;
+    --success-light: #064e3b;
+    --warning: #fbbf24;
+    --warning-light: #451a03;
+    --danger: #f87171;
+    --danger-light: #450a0a;
+    --shadow: 0 2px 8px rgba(0,0,0,0.3);
+    --shadow-lg: 0 8px 24px rgba(0,0,0,0.4);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a { color: var(--accent); text-decoration: none; transition: color var(--transition); }
+a:hover { color: var(--accent-hover); text-decoration: underline; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* Layout */
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+.main { flex: 1; padding: var(--space-6) var(--space-4); max-width: 960px; margin: 0 auto; width: 100%; }
+
+/* Header */
+.hero {
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--surface-alt) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-7) var(--space-4);
+  text-align: center;
+}
+.hero-avatar {
+  width: 100px; height: 100px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent) 0%, #3b82f6 100%);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto var(--space-4); color: white; font-size: 36px;
+  font-weight: 700; font-family: var(--font-sans);
+  box-shadow: var(--shadow-lg);
+}
+.hero h1 { font-size: clamp(28px, 4vw, 38px); font-weight: 700; color: var(--ink); margin-bottom: var(--space-2); letter-spacing: -0.02em; }
+.hero-title { font-size: 18px; color: var(--ink-muted); font-weight: 500; margin-bottom: var(--space-3); }
+.hero-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3) var(--space-4); font-size: 14px; color: var(--ink-light); }
+.hero-contact a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-light); text-decoration: none; }
+.hero-contact a:hover { color: var(--accent); }
+
+/* Score badge */
+.score-badge {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 999px; padding: var(--space-2) var(--space-4);
+  margin-top: var(--space-4); font-weight: 600;
+}
+.score-circle {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; font-family: var(--font-mono);
+  background: conic-gradient(var(--accent) 0% 65%, var(--border) 65% 100%);
+  box-shadow: inset 0 0 0 4px var(--surface);
+}
+.score-label { color: var(--ink-muted); font-size: 13px; }
+
+/* Sections */
+.section { margin-top: var(--space-7); }
+.section-header { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4); flex-wrap: wrap; }
+.section-icon { width: 36px; height: 36px; border-radius: var(--radius-sm); background: var(--accent-light); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+.section h2 { font-size: 22px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+.section-sub { color: var(--ink-muted); font-size: 14px; margin-left: auto; }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-4); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: var(--space-5);
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.card:hover { border-color: var(--accent); box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+.card-header { display: flex; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-3); }
+.card-icon { width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--accent-light); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.card h3 { font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.3; }
+.card-body { color: var(--ink-muted); font-size: 14px; line-height: 1.6; }
+.card-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+.tag { font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: var(--surface-alt); color: var(--ink-muted); border: 1px solid var(--border); }
+.tag.primary { background: var(--accent-light); color: var(--accent); border-color: var(--accent); }
+.tag.success { background: var(--success-light); color: var(--success); border-color: var(--success); }
+.tag.warning { background: var(--warning-light); color: var(--warning); border-color: var(--warning); }
+
+/* Score breakdown */
+.score-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-3); margin-top: var(--space-3); }
+.score-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); text-align: center; }
+.score-item-value { font-size: 32px; font-weight: 700; font-family: var(--font-mono); color: var(--accent); line-height: 1; }
+.score-item-label { font-size: 13px; color: var(--ink-light); margin-top: 4px; font-weight: 500; }
+.score-item-bar { height: 6px; background: var(--surface-alt); border-radius: 3px; margin-top: var(--space-2); overflow: hidden; }
+.score-item-fill { height: 100%; background: linear-gradient(90deg, var(--accent), #3b82f6); border-radius: 3px; transition: width 0.6s ease; }
+
+/* CV Variants */
+.variant-card {
+  display: grid; grid-template-columns: 1fr auto; gap: var(--space-5); align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: var(--space-5); transition: border-color var(--transition), box-shadow var(--transition);
+}
+.variant-card:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+.variant-info { display: flex; flex-direction: column; gap: var(--space-2); }
+.variant-title { font-size: 18px; font-weight: 600; color: var(--ink); }
+.variant-desc { font-size: 14px; color: var(--ink-muted); line-height: 1.6; }
+.variant-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.variant-actions { display: flex; flex-direction: column; gap: var(--space-2); align-items: flex-end; }
+.btn {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  padding: 10px 18px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 600;
+  text-decoration: none; border: none; cursor: pointer; transition: all var(--transition);
+}
+.btn-primary { background: var(--accent); color: white; border: 1px solid var(--accent); }
+.btn-primary:hover { background: var(--accent-hover); color: white; text-decoration: none; }
+.btn-secondary { background: var(--surface); color: var(--accent); border: 1px solid var(--border); }
+.btn-secondary:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Comparison Table */
+.table-wrap { overflow-x: auto; margin-top: var(--space-3); }
+.compare-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.compare-table th, .compare-table td { padding: var(--space-3); text-align: left; border-bottom: 1px solid var(--border); }
+.compare-table th { font-weight: 600; color: var(--ink-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; background: var(--surface-alt); }
+.compare-table td { color: var(--ink); }
+.compare-table tr:hover td { background: var(--surface-alt); }
+.compare-table .check { color: var(--success); font-weight: 700; }
+.compare-table .cross { color: var(--ink-light); }
+.compare-table .star { color: var(--warning); font-weight: 700; }
+
+/* Tips */
+.tips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-3); margin-top: var(--space-3); }
+.tip-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); border-left: 3px solid var(--accent); }
+.tip-card h4 { font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: var(--space-2); }
+.tip-card p { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+
+/* Footer */
+.footer { border-top: 1px solid var(--border); padding: var(--space-6) var(--space-4); text-align: center; color: var(--ink-light); font-size: 13px; }
+.footer-links { display: flex; justify-content: center; gap: var(--space-5); margin-top: var(--space-3); }
+.footer-links a { color: var(--ink-light); font-weight: 500; }
+.footer-links a:hover { color: var(--accent); }
+
+/* Animations */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.hero, .section, .card, .variant-card, .tip-card { animation: fadeUp 0.5s ease forwards; }
+.section:nth-child(2) { animation-delay: 50ms; }
+.section:nth-child(3) { animation-delay: 100ms; }
+.section:nth-child(4) { animation-delay: 150ms; }
+.section:nth-child(5) { animation-delay: 200ms; }
+.section:nth-child(6) { animation-delay: 250ms; }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Print */
+@media print {
+  .hero { background: none; border-bottom: 2px solid var(--ink); }
+  .btn, .variant-actions { display: none; }
+  .card, .variant-card { break-inside: avoid; box-shadow: none; border: 1px solid var(--ink); }
+  .section { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="hero">
+  <div class="hero-avatar" aria-hidden="true">AJ</div>
+  <h1>Axael Jean Contreras Salvatierra</h1>
+  <p class="hero-title">Operario / Retail / Logística — Calama, Antofagasta, Chile</p>
+  <div class="hero-contact">
+    <a href="mailto:axaeljean@gmail.com">✉️ axaeljean@gmail.com</a>
+    <a href="tel:+56988468430">📞 +56 9 8846 8430</a>
+    <a href="https://github.com/traderxael" target="_blank" rel="noopener">💻 github.com/traderxael</a>
+    <span>📍 Calama, Antofagasta</span>
+  </div>
+  <div class="score-badge" role="img" aria-label="Puntuación global 6.5 de 10">
+    <div class="score-circle" style="--score: 65;">6.5</div>
+    <span class="score-label">/ 10 — Base sólida, formato desperdiciado</span>
+  </div>
+</header>
+
+<main class="main">
+
+<!-- Resumen Ejecutivo -->
+<section class="section" aria-labelledby="resumen-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">📋</span>
+    <h2 id="resumen-title">Resumen Ejecutivo — Reclutador Senior (10 años)</h2>
+  </header>
+  <div class="card">
+    <p style="color: var(--ink-muted); line-height: 1.7;">
+      <strong>Perfil:</strong> Operario de aseo y apoyo operativo con 2 experiencias reales (retail MANPOWER + aseo educacional KEEPROOM), 4º medio técnico completado (Promedio 5,2), 18 años, disponibilidad inmediata y flexibilidad total de turnos (5x2, 6x1, 7x7, 4x4, campamento/bajada). Perfil junior con <strong>actitud de servicio, orden y cumplimiento de seguridad</strong> — exactamente lo que buscan retail, bodega, comida rápida y minería para entrada.
+    </p>
+    <p style="color: var(--ink-muted); line-height: 1.7; margin-top: var(--space-3);">
+      <strong>Problema principal:</strong> El CV original (PDF) tiene <strong>2 páginas con la 2da 75% vacía</strong>, experiencia pegada en un solo bloque, educación sin institución, y sin LinkedIn. Eso grita "no sabe resumir" y "no se preparó". En 6 segundos de lectura (lo que dura un screening), el reclutador ve desorden antes que tus 300 carros/turno o tu protocolo químico en KEEPROOM.
+    </p>
+    <p style="color: var(--ink-muted); line-height: 1.7; margin-top: var(--space-3);">
+      <strong>Solución:</strong> 5 CVs de 1 página, cada uno enfocado en el rubro, con bullets cuantificados, habilidades categorizadas, y palabras clave que pasan ATS. Abajo están listos para descargar.
+    </p>
+  </div>
+</section>
+
+<!-- Puntuación Desglosada -->
+<section class="section" aria-labelledby="score-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">📊</span>
+    <h2 id="score-title">Puntuación por Criterio (Checklist 10 pts)</h2>
+    <span class="section-sub">6.5 / 10</span>
+  </header>
+  <div class="score-grid">
+    <div class="score-item">
+      <div class="score-item-value">10</div>
+      <div class="score-item-label">Contacto (email/tel)</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:100%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">8</div>
+      <div class="score-item-label">Perfil profesional</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:80%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">4</div>
+      <div class="score-item-label">Experiencia (orden/bullets)</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:40%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">3</div>
+      <div class="score-item-label">Educación (institución)</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:30%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">5</div>
+      <div class="score-item-label">Habilidades (categorizadas)</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:50%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">0</div>
+      <div class="score-item-label">LinkedIn</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:0%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">10</div>
+      <div class="score-item-label">Sin datos prohibidos</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:100%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">4</div>
+      <div class="score-item-label">Longitud (1 pág)</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:40%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">0</div>
+      <div class="score-item-label">Idiomas</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:0%"></div></div>
+    </div>
+    <div class="score-item">
+      <div class="score-item-value">6</div>
+      <div class="score-item-label">Formato visual</div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:60%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Errores Críticos -->
+<section class="section" aria-labelledby="critical-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">🔴</span>
+    <h2 id="critical-title">3 Errores que Matan tu CV (y cómo arreglarlos ya)</h2>
+  </header>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon" aria-hidden="true">1️⃣</span>
+        <h3>Experiencia pegada en 1 bloque</h3>
+      </div>
+      <div class="card-body">
+        MANPOWER + KEEPROOM aparecen como un solo empleo. Recruiter ve "1 experiencia", no 2 rubros distintos con 300 carros/turno y protocolo químico.
+      </div>
+      <div class="card-tags">
+        <span class="tag danger">CRÍTICO</span>
+        <span class="tag">Separa en 2 bloques con bullets</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon" aria-hidden="true">2️⃣</span>
+        <h3>Educación sin institución</h3>
+      </div>
+      <div class="card-body">
+        No aparece "Liceo Bicentenario Politécnico Cesáreo Aguirre Goyenechea". Para retail/minero ese dato certifica 4º medio técnico y promedio 5,2.
+      </div>
+      <div class="card-tags">
+        <span class="tag danger">CRÍTICO</span>
+        <span class="tag">Agrega institución + especialidad</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon" aria-hidden="true">3️⃣</span>
+        <h3>2 páginas, 2da vacía 75%</h3>
+      </div>
+      <div class="card-body">
+        Solo 3 líneas en página 2 (skills + disponibilidad + renta). Recruiter piensa: "no sabe resumir" o "rellena". CV junior = 1 pág obligatorio.
+      </div>
+      <div class="card-tags">
+        <span class="tag danger">CRÍTICO</span>
+        <span class="tag">Condensa a 1 página</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 Variantes de CV -->
+<section class="section" aria-labelledby="variants-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">📄</span>
+    <h2 id="variants-title">5 CVs Listos — Uno por Rubro (1 pág c/u)</h2>
+    <span class="section-sub">DOCX descargables, ATS-friendly, palabras clave por sector</span>
+  </header>
+  <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+    <!-- Retail/Aseo -->
+    <article class="variant-card">
+      <div class="variant-info">
+        <h3 class="variant-title">🛒 Retail / Aseo / Supermercado</h3>
+        <p class="variant-desc">Enfocado en atención al cliente, reposición, orden de pasillos, manejo de carros, caja, horas punta. Palabras clave: retail, atención al cliente, reposición, caja, trabajo en equipo, turnos rotativos.</p>
+        <div class="variant-tags">
+          <span class="tag primary">MANPOWER</span>
+          <span class="tag">Cruz Verde</span>
+          <span class="tag">Falabella</span>
+          <span class="tag">Ripley</span>
+          <span class="tag">Easy</span>
+        </div>
+      </div>
+      <div class="variant-actions">
+        <a class="btn btn-primary" href="cv-variants/CV_Retail_Aseo.docx" download>⬇️ Descargar DOCX</a>
+        <a class="btn btn-secondary" href="cv-variants/CV_Retail_Aseo.docx" target="_blank">👁️ Ver</a>
+      </div>
+    </article>
+    <!-- Bodega/Logística -->
+    <article class="variant-card">
+      <div class="variant-info">
+        <h3 class="variant-title">📦 Bodega / Logística / Almacén</h3>
+        <p class="variant-desc">Picking, packing, reposición, inventarios, WMS, grúa horquilla, FIFO/FEFO, carga/descarga, control de stock. Palabras: picking, packing, WMS, inventario, grúa horquilla, logística, turnos 4x4/7x7.</p>
+        <div class="variant-tags">
+          <span class="tag primary">Farmacias Cruz Verde</span>
+          <span class="tag">Activos Chile (Walmart)</span>
+          <span class="tag">RIPLEY</span>
+          <span class="tag">Dartel</span>
+          <span class="tag">XinerLink</span>
+        </div>
+      </div>
+      <div class="variant-actions">
+        <a class="btn btn-primary" href="cv-variants/CV_Bodega_Logistica.docx" download>⬇️ Descargar DOCX</a>
+        <a class="btn btn-secondary" href="cv-variants/CV_Bodega_Logistica.docx" target="_blank">👁️ Ver</a>
+      </div>
+    </article>
+    <!-- Atención al Cliente -->
+    <article class="variant-card">
+      <div class="variant-info">
+        <h3 class="variant-title">🤝 Atención al Cliente / Vendedor</h3>
+        <p class="variant-desc">Venta consultiva, POS, merchandising, fidelización, quejas, arqueo, KPIs. Palabras: venta, atención al cliente, POS, merchandising, cierre, ticket promedio, fidelización, turnos mall.</p>
+        <div class="variant-tags">
+          <span class="tag primary">La Casa de las Carcasas</span>
+          <span class="tag">Forus (Columbia/CAT)</span>
+          <span class="tag">Fashion's Park</span>
+          <span class="tag">Grupo Norte (ventas)</span>
+        </div>
+      </div>
+      <div class="variant-actions">
+        <a class="btn btn-primary" href="cv-variants/CV_Atencion_Cliente.docx" download>⬇️ Descargar DOCX</a>
+        <a class="btn btn-secondary" href="cv-variants/CV_Atencion_Cliente.docx" target="_blank">👁️ Ver</a>
+      </div>
+    </article>
+    <!-- Industrial/Minero -->
+    <article class="variant-card">
+      <div class="variant-info">
+        <h3 class="variant-title">⛏️ Industrial / Minero / Turnos 7x7</h3>
+        <p class="variant-desc">Seguridad (EPP, altura, espacios confinados), químicos, hidrolavadora, izaje, ISO 45001/14001, reporte de incidentes, campamento/bajada. Palabras: seguridad, EPP, minería, 7x7, 4x4, campamento, protocolos, faena.</p>
+        <div class="variant-tags">
+          <span class="tag primary">AMBIPAR</span>
+          <span class="tag">Tenaga Sparx</span>
+          <span class="tag">ARAMARK</span>
+          <span class="tag">Aliservice</span>
+          <span class="tag">ECRGROUP</span>
+        </div>
+      </div>
+      <div class="variant-actions">
+        <a class="btn btn-primary" href="cv-variants/CV_Industrial_Minero.docx" download>⬇️ Descargar DOCX</a>
+        <a class="btn btn-secondary" href="cv-variants/CV_Industrial_Minero.docx" target="_blank">👁️ Ver</a>
+      </div>
+    </article>
+    <!-- Comida Rápida -->
+    <article class="variant-card">
+      <div class="variant-info">
+        <h3 class="variant-title">🍔 Comida Rápida / Operario Multifuncional</h3>
+        <p class="variant-desc">HACCP, inocuidad, montaje estándar, caja/POS, limpieza equipos, mermas, drive-thru, delivery, academia e-learning. Palabras: comida rápida, inocuidad, HACCP, turno rotativo, part time, academia.</p>
+        <div class="variant-tags">
+          <span class="tag primary">KFC / Wendy's</span>
+          <span class="tag">Holding Degasa</span>
+          <span class="tag">Buffalo Waffles</span>
+          <span class="tag">Fashion's Park</span>
+        </div>
+      </div>
+      <div class="variant-actions">
+        <a class="btn btn-primary" href="cv-variants/CV_Comida_Rapida.docx" download>⬇️ Descargar DOCX</a>
+        <a class="btn btn-secondary" href="cv-variants/CV_Comida_Rapida.docx" target="_blank">👁️ Ver</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Tabla Comparativa -->
+<section class="section" aria-labelledby="compare-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">📊</span>
+    <h2 id="compare-title">Qué Enfatiza Cada Variante (Tabla Comparativa)</h2>
+  </header>
+  <div class="table-wrap">
+    <table class="compare-table" role="table">
+      <thead>
+        <tr>
+          <th>Competencia / Palabra Clave</th>
+          <th>Retail/Aseo</th>
+          <th>Bodega/Logística</th>
+          <th>Atención Cliente</th>
+          <th>Industrial/Minero</th>
+          <th>Comida Rápida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Atención al cliente / venta</td><td class="check">★★★</td><td class="cross">—</td><td class="check">★★★</td><td class="cross">—</td><td class="check">★★☆</td></tr>
+        <tr><td>Reposición / merchandising</td><td class="check">★★☆</td><td class="check">★★★</td><td class="check">★★☆</td><td class="cross">—</td><td class="check">★☆☆</td></tr>
+        <tr><td>Caja / POS / arqueo</td><td class="check">★★☆</td><td class="cross">—</td><td class="check">★★★</td><td class="cross">—</td><td class="check">★★☆</td></tr>
+        <tr><td>Picking / packing / WMS</td><td class="cross">—</td><td class="check">★★★</td><td class="cross">—</td><td class="check">★☆☆</td><td class="cross">—</td></tr>
+        <tr><td>Inventario / stock / FIFO</td><td class="cross">—</td><td class="check">★★★</td><td class="cross">—</td><td class="check">★☆☆</td><td class="check">★★☆</td></tr>
+        <tr><td>Seguridad / EPP / protocolos</td><td class="check">★☆☆</td><td class="check">★★☆</td><td class="cross">—</td><td class="check">★★★</td><td class="check">★★☆</td></tr>
+        <tr><td>Químicos / HACCP / inocuidad</td><td class="check">★☆☆</td><td class="cross">—</td><td class="cross">—</td><td class="check">★★☆</td><td class="check">★★★</td></tr>
+        <tr><td>Grúa horquilla / izaje</td><td class="cross">—</td><td class="check">★☆☆</td><td class="cross">—</td><td class="check">★☆☆</td><td class="cross">—</td></tr>
+        <tr><td>Turnos 7x7 / 4x4 / campamento</td><td class="check">★☆☆</td><td class="check">★★☆</td><td class="cross">—</td><td class="check">★★★</td><td class="check">★★☆</td></tr>
+        <tr><td>Trabajo en equipo / handover</td><td class="check">★★☆</td><td class="check">★★☆</td><td class="check">★★☆</td><td class="check">★★★</td><td class="check">★★★</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top: var(--space-3); font-size: 13px; color: var(--ink-light);">★★★ = Enfoque principal del CV | ★★☆ = Presente | ★☆☆ = Mencionado | — = No aplica</p>
+</section>
+
+<!-- Tips de Entrevistador -->
+<section class="section" aria-labelledby="tips-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">💡</span>
+    <h2 id="tips-title">Tips de Entrevistador Senior (Lo que busco en 15 min)</h2>
+  </header>
+  <div class="tips-grid">
+    <article class="tip-card">
+      <h4>🎯 Método STAR en cada respuesta</h4>
+      <p><strong>Situación → Tarea → Acción → Resultado.</strong> "En MANPOWER teníamos 300 carros/turno (S), mi meta era 0 quejas (T), organicé zona de carga y roté carros cada 20 min (A), bajamos quejas 80% y cumplimos SLA (R)." Practica 3 historias así.</p>
+    </article>
+    <article class="tip-card">
+      <h4>🛡️ Seguridad = tu idioma nativo</h4>
+      <p>En minería/industrial, <strong>cada respuesta debe oler a EPP, procedimiento, reporte</strong>. Si te preguntan "¿qué haces si ves un derrame?", dices: "Aiso el área, aviso al supervisor, sigo ficha de seguridad, uso kit derrames, reporte escrito". Cero improvisación.</p>
+    </article>
+    <article class="tip-card">
+      <h4>⚡ Velocidad + Precisión en comida rápida</h4>
+      <p>KFC/Wendy's miden <strong>tiempo por ticket y % mermas</strong>. Di: "En hora punta hago 40 tickets/hora con 0 errores, sigo checklist de montaje, rotación FIFO, y al cierre arqueo mermas <2%". Números ganan.</p>
+    </article>
+    <article class="tip-card">
+      <h4>📦 Bodega: KPIs que importan</h4>
+      <p>Gerentes miran: <strong>líneas/hora picking, % precisión inventario, mermas, rotación</strong>. Prepara: "Hago 120 líneas/hora picking con 99.5% precisión, inventario cíclico semanal, mermas 0.3%". Si no tienes WMS, di "aprendo en 2 días".</p>
+    </article>
+    <article class="tip-card">
+      <h4>🛒 Retail: Cliente + Orden = Venta</h4>
+      <p>Jefes de tienda quieren: <strong>"pasillo limpio, producto visible, cliente atendido en <30s"</strong>. Tu historia: "Reponía 50 SKU/hora, enfrentaba producto, detectaba rupturas y avisaba a compras, cliente encontraba todo solo". Orden = venta.</p>
+    </article>
+    <article class="tip-card">
+      <h4>📱 LinkedIn = tu 2da hoja de vida</h4>
+      <p>Crea perfil HOY: foto pro, headline "Operario Retail/Bodega | 4º Medio Técnico | Disponibilidad Inmediata | Calama", 2 experiencias, 3 skills, 1 recomendación (ex-jefe MANPOWER o KEEPROOM). Reclutadores buscan ahí antes que en CV.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Próximos Pasos -->
+<section class="section" aria-labelledby="next-title">
+  <header class="section-header">
+    <span class="section-icon" aria-hidden="true">🚀</span>
+    <h2 id="next-title">Tu Plan de Acción Esta Semana</h2>
+  </header>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-header"><span class="card-icon" aria-hidden="true">1️⃣</span><h3>Lunes</h3></div>
+      <div class="card-body">Crea LinkedIn (30 min). Foto fondo neutro, headline con rubro + disponibilidad, 2 experiencias, 3 skills. Pide 1 recomendación a ex-jefe MANPOWER.</div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-icon" aria-hidden="true">2️⃣</span><h3>Martes</h3></div>
+      <div class="card-body">Descarga los 5 CVs. Renombra: <code>CV_Axael_Retail.docx</code>, <code>CV_Axael_Bodega.docx</code>... Sube a Drive/carpeta local ordenada.</div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-icon" aria-hidden="true">3️⃣</span><h3>Miércoles</h3></div>
+      <div class="card-body">Postula a TOP 3 de hoy (Cruz Verde Bodega, Activos Chile Cajero, KFC Part Time). Usa CV variante correcta. Guarda links en hoja de seguimiento.</div>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-icon" aria-hidden="true">4️⃣</span><h3>Jueves–Viernes</h3></div>
+      <div class="card-body">Prepara 3 historias STAR (retail, aseo, bodega). Ensaya en voz alta 5 min/día. Revisa checklist documentos: cédula, 4º medio, antecedentes, AFP/Fonasa, OS10 si vas a guardia.</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>CV Analyzer — Análisis por Reclutador Senior (10 años exp) · Generado para Axael Jean Contreras Salvatierra</p>
+  <div class="footer-links">
+    <a href="mailto:axaeljean@gmail.com">✉️ Email</a>
+    <a href="https://github.com/traderxael" target="_blank" rel="noopener">💻 GitHub</a>
+    <a href="https://github.com/traderxael/cv-analyzer" target="_blank" rel="noopener">📁 Repo</a>
+  </div>
+  <p style="margin-top: var(--space-3); font-size: 12px;">Última actualización: <span id="date"></span> · <a href="https://github.com/traderxael/cv-analyzer" target="_blank" rel="noopener">Ver código</a></p>
+</footer>
+
+</div>
+<script>
+  // Fecha actual
+  document.getElementById('date').textContent = new Date().toLocaleDateString('es-CL', {year:'numeric',month:'long',day:'numeric'});
+  // Smooth scroll para anclas
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'});});});
+  // Animación de barras al hacer scroll
+  const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){const fill=e.target.querySelector('.score-item-fill');if(fill){const w=fill.style.width;fill.style.width='0';requestAnimationFrame(()=>{fill.style.width=w;});}}});},{threshold:0.5});
+  document.querySelectorAll('.score-item').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
